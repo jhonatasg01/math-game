@@ -5,7 +5,7 @@ import time
 from random import sample
 from mathgame import interface, operacao
 
-interface.titulo("Math Game")
+interface.titulo("Math Game v.1.5")
 
 while True:
     try:
@@ -73,14 +73,20 @@ while True:
                 except ValueError:
                     print("\033[1;31mErro! Digite um valor numérico válido.\033[m")
 
-        #cronômetro para e contabiliza
+        #cronômetro para e contabiliza em minutos ou segundos
         tempo_fim = time.time()
-        tempo_gasto = tempo_fim - tempo_inicio
+        tempo_total = tempo_fim - tempo_inicio
+
+        if tempo_total >= 60:
+            minutos, segundos = divmod(tempo_total, 60)
+            tempo_formatado = f"{int(minutos)}min {int(segundos)}s"
+        else:
+            tempo_formatado = f"{tempo_total:.0f}s"
 
         #dados de desempenho do jogador
-        print("\033[0;47m" + "-" * 25)
-        print(f"\033[1;31;47mErros: {erros}\n\033[1;32;47mAcertos: {acertos}\n\033[1;34mTempo gasto: {tempo_gasto:.2f}s")
-        print("\033[m\033[0;47m" + "-" * 25 + "\n\033[m", end="")
+        print("=" * 27)
+        print(f"\033[1;31mErros: {erros}\n\033[1;32mAcertos: {acertos}\n\033[1;34mTempo gasto: {tempo_formatado}")
+        print("\033[m" + "=" * 27)
 
         #finalizador do programa
         continuar = input("Deseja treinar outra tabuada? [S/N]: ").strip().upper()

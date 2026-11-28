@@ -1,8 +1,8 @@
 def titulo(txt):
-    tamanho = len(txt) + 6
-    print("\033[0;44m" + "-" * tamanho)
-    print(f"   {txt}   ")
-    print("-" * tamanho + "\n\033[m", end="")
+    tamanho = len(txt) + 12
+    print("=" * tamanho)
+    print(f"      {txt}      ")
+    print("=" * tamanho + "\n")
 
 def menu():
     operacao = ["Adição", "Subtração", "Multiplicação", "Divisão", "Sequências Lógicas"]
