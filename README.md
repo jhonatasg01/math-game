@@ -17,7 +17,7 @@ Um jogo de terminal interativo desenvolvido em Python para treinar cálculos mat
   * **Médio:** números base sorteados entre `11` e `50`.
   * **Difícil:** números base sorteados entre `51` e `100`.
 * **Perguntas Embaralhadas:** Utiliza `random.sample` para gerar as questões de `1` a `10` sem repetição e em ordem aleatória a cada rodada.
-* **Cronômetro Integrado:** Mede o tempo exato (em segundos) que o jogador leva para concluir a sessão.
+* **Cronômetro Integrado:** Mede o tempo exato (minutos e segundos) que o jogador leva para concluir a sessão.
 * **Relatório de Desempenho:** Exibe um resumo colorido ao final da partida com o total de **erros**, **acertos** e **tempo gasto**.
 * **Interface Estilizada no Terminal:** Utiliza códigos de escape ANSI para destacar títulos, menus, perguntas e feedbacks visuais.
 * **Tratamento de Erros e Entradas:** Aceita números decimais tanto com vírgula (`,`) quanto com ponto (`.`), valida opções inválidas e permite encerramento seguro a qualquer momento via `Ctrl + C`.
